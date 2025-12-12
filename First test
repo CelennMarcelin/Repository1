@@ -1,5 +1,5 @@
 print("Hi!")
 n= 3
 for i in range (n):
-    print ("Hi", n)
+    print ("Hi", i)
 print ("Hello toi")
